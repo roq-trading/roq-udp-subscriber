@@ -81,7 +81,7 @@ uint16_t Controller::operator()(Trace<server::oms::Cancel> const &) {
   throw server::oms::NotSupported{"not supported"sv};
 }
 
-uint16_t Controller::operator()(Trace<CancelAllOrders> const &, [[maybe_unused]] std::string_view const &request_id) {
+uint16_t Controller::operator()(Trace<server::oms::CancelAll> const &) {
   throw server::oms::NotSupported{"not supported"sv};
 }
 
